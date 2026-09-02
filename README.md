@@ -12,7 +12,12 @@
 Atualmente estou focado no aprendizado de Python e lógica de programação, além de desenvolver projetos de Front-end (HTML/CSS) e automação com Arduino (C++). Busco evoluir constantemente minhas habilidades e aplicar boas práticas de mercado no meu código.
 
 ---
+⭐ Minha Conta Secundária
+<div align="center"> <a href="https://github.com/gabrielaraujo-eng"> <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:172554,100:0B1120&text=⭐%20GITHUB%20SECUNDÁRIO%20⭐&fontColor=56CCF2&fontSize=28&animation=fadeIn" /> </a> <br>
+👨‍💻 Também estou no GitHub como gabrielaraujo-eng
+<a href="https://github.com/gabrielaraujo-eng"> <img src="https://img.shields.io/badge/🚀%20ACESSAR%20MINHA%20CONTA%20SECUNDÁRIA-56CCF2?style=for-the-badge&logo=github&logoColor=0B1120" /> </a> </div>
 
+---
 ### 🛠️ Tecnologias 
 
 * 💻 **Linguagens:** Python | C++ (Arduino) | Haskell
