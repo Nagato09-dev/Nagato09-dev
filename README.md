@@ -1,6 +1,6 @@
 # Arquivo de backup dos projetos
 
-> 📦 **BACKUP:** este perfil é uma cópia de segurança dos projetos do perfil original. Os repositórios foram reconstruídos a partir dos arquivos disponíveis no Google Drive.
+> 📦 **BACKUP — 28/11/2026:** este perfil é uma cópia de segurança dos projetos do perfil original. Os repositórios foram reconstruídos a partir dos arquivos disponíveis no Google Drive.
 
 ## Conteúdo do backup
 
