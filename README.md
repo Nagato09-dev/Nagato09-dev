@@ -5,6 +5,7 @@ Olá! Eu sou **Gabriel**.
 Esta conta está sendo usada atualmente para trabalhar no fork do perfil gabrielaraujo-eng:
 
 - [Curso_senai](https://github.com/Nagato09-dev/Curso_senai)
-- [Slides}(https://github.com/Nagato09-dev/)
+- [Slides](https://github.com/Nagato09-dev/manutencao-industrial-banco-360)
 
-O `Curso_senai` é um fork do repositório principal [gabrielaraujo-eng](https://github.com/gabrielaraujo-eng).
+O `Curso_senai` é um fork do repositório principal [gabrielaraujo-eng](https://github.com/gabrielaraujo-eng). <br>
+O `Slides` é um fork do repositorio principal [gabrielaraujo-eng](https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360).
